@@ -36,16 +36,13 @@ The plugin then shows as signed in to `mcp.brightdata.com`. Requests count again
 - "What's the newest Python release on https://www.python.org/downloads/? Use Bright Data."
 - "Compare the plans and prices on https://vercel.com/pricing and https://www.netlify.com/pricing/. Use Bright Data."
 
-## Unattended runs (headless, CI)
+## Headless runs
 
-When you run `agy -p`, nobody is there to approve tool calls, so Antigravity blocks the Bright Data calls and the answer comes back empty. To allow them for one run, pass this setting:
+With `agy -p`, Antigravity blocks the Bright Data tools unless you allow them. To allow them for one run:
 
 ```bash
-agy -p "What's the newest Python release on https://www.python.org/downloads/? Use Bright Data." \
-  --settings '{"permissions":{"allow":["mcp(bright-data_brightdata/*)"]}}'
+agy -p "<your prompt>" --settings '{"permissions":{"allow":["mcp(bright-data_brightdata/*)"]}}'
 ```
-
-This lets the agent search and read pages with Bright Data without asking you first. It approves only the Bright Data tools, and Antigravity doesn't save it.
 
 ## What the plugin includes
 
