@@ -13,7 +13,7 @@ These tools return the source itself: a page as it is right now, or the search e
 |---|---|---|
 | The results for one search: titles, links, snippets | `search_engine` | `query`. Optional: `engine`, `page`, `time_range` |
 | Result lists for 2 to 5 searches | `search_engine_batch` | `queries`: a list of up to 5 objects, each with `query` and the same optional inputs as `search_engine` |
-| The text of one page | `scrape_as_markdown` | `url`: a full address starting with `https://` or `http://`. Optional: `format`, and `snapshot_id` with `start` to read the next part of a cut page |
+| The text of one page | `web_fetch` | `url`: a full address starting with `https://` or `http://`. Optional: `format`, and `snapshot_id` with `start` to read the next part of a cut page |
 | The text of 2 to 5 pages | `scrape_batch` | `urls`: a list of up to 5 full addresses. Optional: `format`, one for all the pages |
 
 Accepted values for the optional inputs in the table above:
@@ -33,7 +33,7 @@ When to call:
 ## Limits
 
 - A batch takes at most 5 searches or 5 pages. Split a longer list into several calls.
-- `scrape_as_markdown` returns up to 40,000 characters of a page. `scrape_batch` returns up to 40,000 characters in total, shared between its pages: short pages come back whole, longer ones split what is left.
+- `web_fetch` returns up to 40,000 characters of a page. `scrape_batch` returns up to 40,000 characters in total, shared between its pages: short pages come back whole, longer ones split what is left.
 
 ## Check what came back
 
@@ -41,7 +41,7 @@ Check every item in a batch, not only the call:
 
 - If the Bright Data tools are missing, or a call fails with a sign-in error, the user is not signed in. Stop and tell them to sign in: `/plugin` > **bright-data** > **Sign in** in the CLI, or **Customizations > Installed > Bright Data > Accounts** in the App. Do not look for the tools elsewhere.
 - If a call or a batch item returns an error, read what it says and act on it. If it still fails, tell the user plainly which URL or search failed, and answer only from what did come back.
-- If a page was cut and the answer is not in the returned text, call `scrape_as_markdown` with the same `url` and `format`, plus the `snapshot_id` and `start` from its `next` field.
+- If a page was cut and the answer is not in the returned text, call `web_fetch` with the same `url` and `format`, plus the `snapshot_id` and `start` from its `next` field.
 
 ## Answering
 
