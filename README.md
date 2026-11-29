@@ -38,8 +38,6 @@ The plugin then shows as signed in to `mcp.brightdata.com`. Requests count again
 
 ## Headless runs
 
-With `agy -p`, Antigravity blocks the Bright Data tools unless you allow them. To allow them for one run:
-
 ```bash
 agy -p "<your prompt>" --settings '{"permissions":{"allow":["mcp(bright-data_brightdata/*)"]}}'
 ```
