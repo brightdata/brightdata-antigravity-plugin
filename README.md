@@ -36,6 +36,12 @@ The plugin then shows as signed in to `mcp.brightdata.com`. Requests count again
 - "What's the newest Python release on https://www.python.org/downloads/? Use Bright Data."
 - "Compare the plans and prices on https://vercel.com/pricing and https://www.netlify.com/pricing/. Use Bright Data."
 
+## Headless runs
+
+```bash
+agy -p "<your prompt>" --settings '{"permissions":{"allow":["mcp(bright-data_brightdata/*)"]}}'
+```
+
 ## What the plugin includes
 
 | Component | What it does |
