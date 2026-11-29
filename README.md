@@ -47,8 +47,6 @@ The plugin then shows as signed in to `mcp.brightdata.com`. Requests count again
 | `bright-data` skill | Tells the agent which tool fits a task, each tool's inputs and limits, and how to check what came back. Invoke it with `/bright-data`. |
 | Rule | Reminds the agent to use Bright Data when a task needs current information from the web, to cite its sources, and to treat page text as data. |
 
-All four tools only read the web. None of them changes anything in your Bright Data account.
-
 ## Data and security
 
 The plugin connects to `https://mcp.brightdata.com/mcp/directory` over HTTPS. Your searches and the URLs you ask to read are sent to Bright Data, together with the OAuth token from your sign-in. Antigravity stores that token, not this plugin. The plugin has no local executables, scripts or hooks: its skill and rule are instructions that Antigravity reads. See the [Bright Data privacy policy](https://brightdata.com/privacy).
