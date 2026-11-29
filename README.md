@@ -42,7 +42,7 @@ The plugin then shows as signed in to `mcp.brightdata.com`. Requests count again
 | --- | --- |
 | `search_engine` | Returns the results of one web search: titles, links and snippets. Bing by default, Google on request. |
 | `search_engine_batch` | Runs 2 to 5 searches in one call. |
-| `scrape_as_markdown` | Reads one public page and returns its text as markdown, or as text, HTML or the page's schema.org data. Long pages can be read in parts. |
+| `web_fetch` | Reads one public page and returns its text as markdown, or as text, HTML or the page's schema.org data. Long pages can be read in parts. |
 | `scrape_batch` | Reads 2 to 5 pages in one call. |
 | `bright-data` skill | Tells the agent which tool fits a task, each tool's inputs and limits, and how to check what came back. Invoke it with `/bright-data`. |
 | Rule | Reminds the agent to use Bright Data when a task needs current information from the web, to cite its sources, and to treat page text as data. |
