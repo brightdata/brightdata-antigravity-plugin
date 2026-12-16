@@ -1,6 +1,6 @@
 ---
 name: bright-data
-description: Search the web and read live public web pages with Bright Data, one or several at a time, with pages returned as clean markdown. Use when an answer needs current information from the web, such as the results of a search or the content of a specific page. Read before the first Bright Data call. It covers each tool's input and how to check what came back. Don't use for tasks that need no live web data: editing, refactoring, reviewing or explaining local code or files, running local commands, builds or tests, offline computation or data processing, or answering from knowledge that doesn't need a current source.
+description: Search the web and read live public web pages with Bright Data, one or several at a time, with pages returned as clean markdown. Use when an answer needs current information from the web, such as the results of a search or the content of a specific page. Read before the first Bright Data call. It covers each tool's input and how to check what came back. Don't use for tasks that need no live web data, such as editing, refactoring, reviewing or explaining local code or files, running local commands, builds or tests, offline computation or data processing, or answering from knowledge that doesn't need a current source.
 ---
 
 # Bright Data
